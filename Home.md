@@ -1,5 +1,10 @@
 # Offline Prayer Time clock
- There are two excel sheets, first is to calculate iqama time and other will be uploaded to clock database
+
+There are four parts of this project
+1. SBC - Raspberry PI
+2. LAMP server
+3. Two excel sheets. There are two excel sheets, first is to calculate iqama time and other will be uploaded to clock database
+4. Code in PHP
 
 # STEPS
 1. Open "yearly-prayer-time-calculator.xlsx", on line one add the iqama difference from actual time, e.g., you want iqama time after 15 minutes of Azan time then enter in column C, it will calculate the iqama for whole year. In similar way calculate iqama for other azan timings
