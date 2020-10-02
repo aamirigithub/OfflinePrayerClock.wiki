@@ -8,7 +8,8 @@ There are four parts of this project
 
 # STEPS
 1. Open "yearly-prayer-time-calculator.xlsx", on line one add the iqama difference from actual time, e.g., you want iqama time after 15 minutes of Azan time then enter in column C, it will calculate the iqama for whole year. In similar way calculate iqama for other azan timings
-2. Open "prayerTime_Offline.csv" and add the whole column of iqama from first sheet and accordingly reset of the iqama's for other columns
+2. Open "prayerTime_Offline.csv" and add the whole column of iqama from first sheet and accordingly rest of the iqama's time for other columns
+3. Make sure "prayerTime_Offline.csv" Date format is yyyy/m/d, use yyyy-mm-dd and time format is hh:mm:ss
 
 # Data import instructions
 1. In web browser http://<192.168.1.101>/phpmyadmin/
